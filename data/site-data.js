@@ -18,7 +18,8 @@ window.SITE_DATA = {
     scholarStats: {
       fallbackCitations: 149,
       urls: [
-        "https://cdn.jsdelivr.net/gh/lx970414/lx970414.github.io@google-scholar-stats/gs_data.json",
+        "https://cdn.jsdelivr.net/gh/xiangli-ouc/xiangli-ouc.github.io@google-scholar-stats/gs_data.json",
+        "https://raw.githubusercontent.com/xiangli-ouc/xiangli-ouc.github.io/google-scholar-stats/gs_data.json",
         "https://raw.githubusercontent.com/lx970414/lx970414.github.io/google-scholar-stats/gs_data.json"
       ]
     }

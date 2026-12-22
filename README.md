@@ -1,6 +1,6 @@
 # Xiang Li (李享) — Academic Homepage
 
-Live site: **https://lx970414.github.io/**
+Live site: **https://xiangli-ouc.github.io/**
 
 Zero-build, minimalist static academic homepage for GitHub Pages, with automated daily Google Scholar citation syncing via GitHub Actions.
 
