@@ -176,7 +176,9 @@
     const firstCount = data.publications.filter(function (p) {
       return p.role === "first";
     }).length;
-    const totalCount = data.publications.length;
+    const cofirstCount = data.publications.filter(function (p) {
+      return p.role === "cofirst";
+    }).length;
     const fallbackCit = data.profile.scholarStats.fallbackCitations;
 
     container.innerHTML =
@@ -187,10 +189,12 @@
       firstCount +
       "</strong> First-author papers" +
       "</button>" +
-      '<button type="button" class="stat-pill stat-cofirst" data-pill-filter="all">' +
+      '<button type="button" class="stat-pill stat-cofirst' +
+      (activeFilter === "cofirst" ? " is-selected" : "") +
+      '" data-pill-filter="cofirst">' +
       "<strong>" +
-      totalCount +
-      "</strong> Selected publications" +
+      cofirstCount +
+      "</strong> Co-first-author papers" +
       "</button>" +
       '<a class="stat-pill stat-citations" href="' +
       escapeHtml(data.profile.googleScholar) +
@@ -203,7 +207,7 @@
     container.querySelectorAll("[data-pill-filter]").forEach(function (btn) {
       btn.addEventListener("click", function () {
         const target = btn.getAttribute("data-pill-filter");
-        setFilter(target === "all" ? "all" : activeFilter === target ? "all" : target);
+        setFilter(activeFilter === target ? "all" : target);
       });
     });
   }
@@ -215,8 +219,8 @@
     const pubs = data.publications;
     const counts = {
       all: pubs.length,
-      first: pubs.filter(function (p) {
-        return p.role === "first";
+      lead: pubs.filter(function (p) {
+        return p.role === "first" || p.role === "cofirst";
       }).length,
       conference: pubs.filter(function (p) {
         return p.category === "conference";
@@ -228,7 +232,7 @@
 
     const tabs = [
       { id: "all", label: "All (" + counts.all + ")" },
-      { id: "first", label: "First-author (" + counts.first + ")" },
+      { id: "lead", label: "First / Co-First (" + counts.lead + ")" },
       { id: "conference", label: "Conferences (" + counts.conference + ")" },
       { id: "journal", label: "Journals (" + counts.journal + ")" }
     ];
