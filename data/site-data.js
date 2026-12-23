@@ -405,9 +405,9 @@ window.SITE_DATA = {
   honors: {
     subheading: "Selected Honors",
     items: [
-      "CAST Young Sci-Tech Talent Cultivation Program for Ph.D. Students, 2026.",
-      "Outstanding Graduate of Ocean University of China, 2026.",
+      "CAST Young Science and Technology Talent Cultivation Program (Doctoral Student Special Plan), 2026.",
       "National Scholarship for Doctoral Students, 2025.",
+      "Outstanding Graduate of Ocean University of China, 2026.",
       "Outstanding Graduate Student, Ocean University of China, 2025."
     ]
   },
