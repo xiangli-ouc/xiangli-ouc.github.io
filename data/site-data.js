@@ -16,11 +16,10 @@ window.SITE_DATA = {
     googleScholar: "https://scholar.google.com/citations?user=4tUWtNAAAAAJ",
     github: "https://github.com/lx970414",
     scholarStats: {
-      fallbackCitations: 149,
+      fallbackCitations: 184,
       urls: [
-        "https://cdn.jsdelivr.net/gh/xiangli-ouc/xiangli-ouc.github.io@google-scholar-stats/gs_data.json",
         "https://raw.githubusercontent.com/xiangli-ouc/xiangli-ouc.github.io/google-scholar-stats/gs_data.json",
-        "https://raw.githubusercontent.com/lx970414/lx970414.github.io/google-scholar-stats/gs_data.json"
+        "https://cdn.jsdelivr.net/gh/xiangli-ouc/xiangli-ouc.github.io@google-scholar-stats/gs_data.json"
       ]
     }
   },

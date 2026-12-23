@@ -556,7 +556,8 @@
         const json = await res.json();
         if (json && typeof json.citedby === "number") {
           const citEl = document.getElementById("total_cit");
-          if (citEl) citEl.textContent = String(json.citedby);
+          const bestCount = Math.max(Number(stats.fallbackCitations) || 0, json.citedby);
+          if (citEl) citEl.textContent = String(bestCount);
           return;
         }
       } catch (_err) {
